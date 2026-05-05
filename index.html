@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Letter - Shubhankar Chavan for Dynatrace India</title>
+  <style>
+    :root {
+      --dt-blue: #1496ff;
+      --dt-blue-deep: #1284ea;
+      --dt-green: #b4dc00;
+      --dt-forest: #73be28;
+      --dt-purple: #6f2da8;
+      --dt-purple-deep: #591f91;
+      --ink: #f8fbff;
+      --muted: #a9b7c8;
+      --soft: rgba(255, 255, 255, 0.08);
+      --soft-strong: rgba(255, 255, 255, 0.14);
+      --line: rgba(255, 255, 255, 0.18);
+      --paper: #05070d;
+      --panel: rgba(8, 12, 22, 0.84);
+      --panel-strong: rgba(13, 18, 30, 0.94);
+      --shadow: 0 28px 90px rgba(0, 0, 0, 0.52);
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: var(--paper);
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 11% 8%, rgba(20, 150, 255, 0.34), transparent 27rem),
+        radial-gradient(circle at 88% 0%, rgba(180, 220, 0, 0.24), transparent 24rem),
+        radial-gradient(circle at 78% 76%, rgba(111, 45, 168, 0.34), transparent 28rem),
+        linear-gradient(135deg, #05070d 0%, #07101e 42%, #090a12 100%);
+      overflow-x: hidden;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    body::before {
+      opacity: 0.28;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to bottom, black 0%, transparent 76%);
+    }
+
+    body::after {
+      background:
+        linear-gradient(120deg, transparent 0 18%, rgba(20, 150, 255, 0.12) 18% 19%, transparent 19% 100%),
+        linear-gradient(28deg, transparent 0 53%, rgba(180, 220, 0, 0.10) 53% 54%, transparent 54% 100%);
+      opacity: 0.85;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0;
+    }
+
+    .letter-shell {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.035)),
+        var(--panel);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(22px);
+    }
+
+    .letter-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, var(--dt-blue), var(--dt-green), var(--dt-purple), var(--dt-forest));
+      height: 6px;
+      z-index: 2;
+    }
+
+    .letter-shell::after {
+      content: "";
+      position: absolute;
+      width: 620px;
+      height: 620px;
+      right: -260px;
+      top: -250px;
+      background: conic-gradient(from 210deg, rgba(20, 150, 255, 0.00), rgba(20, 150, 255, 0.34), rgba(180, 220, 0, 0.28), rgba(111, 45, 168, 0.26), rgba(20, 150, 255, 0.00));
+      border-radius: 50%;
+      filter: blur(8px);
+      opacity: 0.58;
+      pointer-events: none;
+    }
+
+    .hero {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 34px;
+      padding: 52px 54px 30px;
+      align-items: start;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      min-width: 0;
+    }
+
+    .dynatrace-logo {
+      width: min(318px, 100%);
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 18px 32px rgba(20, 150, 255, 0.18));
+    }
+
+    .company-badge {
+      width: fit-content;
+      margin-top: 24px;
+      padding: 9px 14px;
+      border: 1px solid rgba(180, 220, 0, 0.34);
+      border-radius: 999px;
+      background: rgba(180, 220, 0, 0.09);
+      color: #e9ff86;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 18px 0 0;
+      max-width: 720px;
+      font-size: clamp(38px, 6.2vw, 74px);
+      line-height: 0.93;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+
+    .role-gradient {
+      display: block;
+      background: linear-gradient(90deg, #ffffff 0%, #c9eeff 25%, #deff69 62%, #dcb8ff 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 36px rgba(20, 150, 255, 0.18);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .meta-card {
+      min-height: 106px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.07);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
+    }
+
+    .meta-label {
+      display: block;
+      margin-bottom: 10px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+    }
+
+    .meta-card strong {
+      display: block;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .body {
+      position: relative;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 28px;
+      padding: 10px 54px 54px;
+    }
+
+    .letter-main {
+      display: grid;
+      gap: 22px;
+    }
+
+    .section {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.035)),
+        rgba(6, 9, 17, 0.74);
+      padding: 26px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .salutation {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .section h2 {
+      margin: 0 0 14px;
+      color: #ffffff;
+      font-size: 21px;
+      letter-spacing: 0;
+    }
+
+    .section p {
+      margin: 0;
+      color: #dbe7f5;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    .section p + p {
+      margin-top: 14px;
+    }
+
+    .highlight {
+      color: #ffffff;
+      font-weight: 800;
+    }
+
+    .accent-blue {
+      color: #75c7ff;
+    }
+
+    .accent-green {
+      color: #dfff4d;
+    }
+
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .pillar {
+      position: relative;
+      min-height: 128px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.065);
+    }
+
+    .pillar::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 5px;
+      background: var(--stripe, var(--dt-blue));
+    }
+
+    .pillar h3 {
+      margin: 0 0 8px;
+      color: #ffffff;
+      font-size: 16px;
+      letter-spacing: 0;
+    }
+
+    .pillar p {
+      color: #bdcadb;
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .tag {
+      padding: 9px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      color: #f6f9ff;
+      font-size: 13px;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+
+    .commitment {
+      position: relative;
+      overflow: hidden;
+      border-color: rgba(180, 220, 0, 0.34);
+      background:
+        linear-gradient(135deg, rgba(180, 220, 0, 0.14), rgba(20, 150, 255, 0.08) 48%, rgba(111, 45, 168, 0.12)),
+        var(--panel-strong);
+    }
+
+    .commitment::after {
+      content: "";
+      position: absolute;
+      inset: auto 22px 22px auto;
+      width: 138px;
+      height: 138px;
+      border: 1px solid rgba(180, 220, 0, 0.34);
+      border-radius: 30px;
+      transform: rotate(18deg);
+      opacity: 0.28;
+    }
+
+    .side-panel {
+      display: grid;
+      gap: 18px;
+      align-content: start;
+    }
+
+    .profile-card {
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.13), rgba(255, 255, 255, 0.04)),
+        rgba(5, 9, 18, 0.74);
+      padding: 24px;
+    }
+
+    .avatar {
+      width: 82px;
+      height: 82px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 24px;
+      background:
+        linear-gradient(135deg, rgba(20, 150, 255, 0.94), rgba(180, 220, 0, 0.78) 50%, rgba(111, 45, 168, 0.92));
+      color: #ffffff;
+      font-size: 27px;
+      font-weight: 900;
+      box-shadow: 0 18px 52px rgba(20, 150, 255, 0.22);
+    }
+
+    .profile-card h2 {
+      margin: 18px 0 5px;
+      font-size: 25px;
+      letter-spacing: 0;
+    }
+
+    .profile-card .sub {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .contact-list {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.065);
+      color: #eef6ff;
+      font-size: 13px;
+      font-weight: 700;
+      word-break: break-word;
+      transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+    }
+
+    .contact-link:hover {
+      transform: translateY(-2px);
+      border-color: rgba(20, 150, 255, 0.56);
+      background: rgba(20, 150, 255, 0.11);
+    }
+
+    .dot {
+      flex: 0 0 auto;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--dot, var(--dt-blue));
+      box-shadow: 0 0 18px var(--dot, var(--dt-blue));
+    }
+
+    .mini-panel {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.065);
+    }
+
+    .mini-panel h3 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: #ffffff;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .mini-panel p {
+      margin: 0;
+      color: #c9d6e7;
+      font-size: 14px;
+      line-height: 1.64;
+    }
+
+    .closing {
+      position: relative;
+      z-index: 3;
+      padding: 0 54px 54px;
+    }
+
+    .signature {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+      margin-bottom: 26px;
+      padding: 24px 26px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .signature p {
+      margin: 0;
+      color: #cbd8e9;
+      line-height: 1.6;
+    }
+
+    .signature strong {
+      display: block;
+      margin-top: 4px;
+      color: #ffffff;
+      font-size: 22px;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--dt-blue), var(--dt-green));
+      color: #06101b;
+      font-size: 14px;
+      font-weight: 900;
+      box-shadow: 0 18px 42px rgba(20, 150, 255, 0.24);
+      white-space: nowrap;
+    }
+
+    .wish {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(26px, 5vw, 46px);
+      border: 1px solid rgba(180, 220, 0, 0.36);
+      border-radius: 28px;
+      background:
+        linear-gradient(110deg, rgba(20, 150, 255, 0.26), rgba(180, 220, 0, 0.20) 50%, rgba(111, 45, 168, 0.30)),
+        rgba(255, 255, 255, 0.07);
+      box-shadow:
+        0 0 80px rgba(20, 150, 255, 0.18),
+        inset 0 0 54px rgba(180, 220, 0, 0.08);
+    }
+
+    .wish::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.11) 1px, transparent 1px),
+        linear-gradient(rgba(255, 255, 255, 0.11) 1px, transparent 1px);
+      background-size: 28px 28px;
+      opacity: 0.18;
+    }
+
+    .wish h2 {
+      position: relative;
+      margin: 0;
+      max-width: 980px;
+      font-size: clamp(30px, 5vw, 58px);
+      line-height: 1.04;
+      letter-spacing: 0;
+      text-shadow:
+        0 0 20px rgba(255, 255, 255, 0.18),
+        0 0 52px rgba(20, 150, 255, 0.36);
+    }
+
+    .print-note {
+      margin-top: 16px;
+      color: rgba(255, 255, 255, 0.44);
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 920px) {
+      .hero,
+      .body,
+      .signature {
+        grid-template-columns: 1fr;
+      }
+
+      .body {
+        padding-top: 4px;
+      }
+
+      .signature {
+        align-items: start;
+      }
+
+      .cta {
+        width: fit-content;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 18px, 1120px);
+        padding: 9px 0;
+      }
+
+      .letter-shell {
+        border-radius: 20px;
+      }
+
+      .hero,
+      .body,
+      .closing {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .hero {
+        padding-top: 34px;
+      }
+
+      .meta-grid,
+      .pillar-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section,
+      .profile-card,
+      .mini-panel,
+      .signature {
+        border-radius: 18px;
+      }
+
+      .tag {
+        white-space: normal;
+      }
+    }
+
+    @media print {
+      body {
+        background: #05070d;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .page {
+        width: 100%;
+        padding: 0;
+      }
+
+      .letter-shell {
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      .contact-link:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <article class="letter-shell" aria-label="Application letter for Dynatrace India">
+      <header class="hero">
+        <section>
+          <div class="brand-lockup" aria-label="Dynatrace logo">
+            <svg class="dynatrace-logo" height="444" width="2500" xmlns="http://www.w3.org/2000/svg" viewBox="0.6 0.4 798.5 141.2" role="img" aria-label="Dynatrace">
+              <path d="M578.6 37.2h-18.4c-5.2 0-8.8 1-11 3.2-2.2 2.1-3.3 5.8-3.3 10.8v63.6h-11V50.4c.1-4.9.9-10.2 3.5-14.2 4.7-7.5 13.7-8.9 20.4-8.9h19.9v9.9zm-71 67.6c-5.2 0-8.8-1-11-3.2-2.2-2.1-3.3-5.6-3.3-10.6V37.2h23.1v-9.9h-23.1V1h-11v90.6c.1 4.9.9 10.2 3.5 14.2 4.7 7.5 13.7 8.9 20.4 8.9h19.9v-9.9zM219.3 1v26.2h-23.1c-14 0-22.5 4.2-27.8 9.3-8.1 7.9-8.1 19.2-8.1 20.4v28.2c0 1.2 0 12.5 8.1 20.4 5.2 5.1 13.7 9.3 27.8 9.3h10.3c6.7 0 15.7-1.5 20.4-8.9 2.5-4 3.4-9.3 3.5-14.2V1zM216 101.7c-2.2 2.1-5.8 3.2-11 3.2h-10c-9.1 0-14.8-2.6-18.2-6-4.1-4-5.5-9.3-5.5-13.4V56.6c0-4.1 1.4-9.4 5.5-13.4 3.5-3.4 9.1-6 18.2-6h24.2v53.9c.1 4.9-1 8.4-3.2 10.6zm462.2-58.5c3.5-3.4 9.1-6 18.2-6h26.5v-9.9h-25.4c-14 0-22.5 4.2-27.8 9.3-8.1 7.9-8.1 19.2-8.1 20.4v28.2c0 1.2 0 12.5 8.1 20.4 5.2 5.1 13.7 9.3 27.8 9.3h25.4V105h-26.5c-9.1 0-14.8-2.6-18.2-6-4.1-4-5.5-9.3-5.5-13.4v-29c0-4.1 1.4-9.5 5.5-13.4zM470.9 56.9c0-1.2 0-12.5-8.1-20.4-5.2-5.1-13.7-9.3-27.8-9.3h-24.5v9.9h25.6c9.1 0 14.8 2.6 18.2 6 4.1 4 5.5 9.3 5.5 13.4V65h-35.1c-6.7 0-15.7 1.5-20.4 8.9-2.5 4-3.4 9.3-3.5 14.2v3.5c.1 4.9.9 10.2 3.5 14.2 4.7 7.5 13.7 8.9 20.4 8.9H447c6.7 0 15.7-1.5 20.4-8.9 2.5-4 3.4-9.3 3.5-14.2zm-14.3 44.8c-2.2 2.1-5.8 3.2-11 3.2h-19.4c-5.2 0-8.8-1-11-3.2S412 96 412 91.1v-2.4c0-5 1.1-8.5 3.3-10.6s5.8-3.2 11-3.2h33.6v16.2c0 4.9-1.1 8.4-3.3 10.6zm196.3-44.8c0-1.2 0-12.5-8.1-20.4-5.2-5.1-13.7-9.3-27.8-9.3h-24.5v9.9h25.6c9.1 0 14.8 2.6 18.2 6 4.1 4 5.5 9.3 5.5 13.4V65h-35.1c-6.7 0-15.7 1.5-20.4 8.9-2.5 4-3.4 9.3-3.5 14.2v3.5c.1 4.9.9 10.2 3.5 14.2 4.7 7.5 13.7 8.9 20.4 8.9H629c6.7 0 15.7-1.5 20.4-8.9 2.5-4 3.4-9.3 3.5-14.2zm-14.3 44.8c-2.2 2.1-5.8 3.2-11 3.2h-19.4c-5.2 0-8.8-1-11-3.2S594 96 594 91.1v-2.4c0-5 1.1-8.5 3.3-10.6s5.8-3.2 11-3.2h33.6v16.2c0 4.9-1.1 8.4-3.3 10.6zM317.8 27.2h-11.5l-27.9 72.6-27.9-72.6h-11.4l33.6 87.5-10.1 26.3h11.5zm74.4 29.7c0-1.2 0-12.5-8-20.4-5.1-5-13.2-9.1-26.4-9.3h-1.2c-13.2.2-21.3 4.3-26.4 9.3-8 7.9-8 19.2-8 20.4v57.9h11V56.6c0-4.1 1.3-9.4 5.4-13.4 3.4-3.3 9.9-5.9 18.6-6 8.7.1 15.2 2.7 18.6 6 4 4 5.4 9.3 5.4 13.4v58.2h11zM791 36.5c-5.1-5-13.2-9.1-26.4-9.3h-1.2c-13.2.2-21.3 4.3-26.4 9.3-8 7.9-8 19.2-8 20.4v28.2c0 1.2 0 12.5 8 20.4 5.1 5 13.2 9.1 26.4 9.3h26v-10H764c-8.7-.1-15.2-2.7-18.6-6-4-4-5.4-9.3-5.4-13.4V75.1h59V56.9c.1-1.2.1-12.5-8-20.4zm-50.9 28.7v-8.6c0-4.1 1.3-9.4 5.4-13.4 3.4-3.3 9.9-5.9 18.6-6 8.7.1 15.2 2.7 18.6 6 4 4 5.4 9.3 5.4 13.4v8.6z" fill="#fff"/>
+              <path d="M47.7 12.7c-1.8 9.5-4 23.6-5.2 37.9-2.1 25.2-.8 42.1-.8 42.1L6.2 126.4s-2.7-18.9-4.1-40.2C1.3 73 1 61.4 1 54.4c0-.4.2-.8.2-1.2 0-.5.6-5.2 5.2-9.6 5-4.8 41.9-33.7 41.3-30.9z" fill="#1496ff"/>
+              <path d="M47.7 12.7c-1.8 9.5-4 23.6-5.2 37.9 0 0-39.3-4.7-41.5 4.8 0-.5.7-6.3 5.3-10.7 5-4.8 42-34.8 41.4-32z" fill="#1284ea"/>
+              <path d="M1 53.1v2.2c.4-1.7 1.1-2.9 2.5-4.8 2.9-3.7 7.6-4.7 9.5-4.9 9.6-1.3 23.8-2.8 38.1-3.2 25.3-.8 42 1.3 42 1.3L128.6 10S110 6.5 88.8 4c-13.9-1.7-26.1-2.6-33-3-.5 0-5.4-.6-10 3.8-5 4.8-30.4 28.9-40.6 38.6C.6 47.8 1 52.7 1 53.1z" fill="#b4dc00"/>
+              <path d="M127.3 96.2c-9.6 1.3-23.8 2.9-38.1 3.4-25.3.8-42.1-1.3-42.1-1.3l-35.5 33.8s18.8 3.7 40 6.1c13 1.5 24.5 2.3 31.5 2.7.5 0 1.3-.4 1.8-.4s5.4-.9 10-5.3c5-4.8 35.2-39.3 32.4-39z" fill="#6f2da8"/>
+              <path d="M127.3 96.2c-9.6 1.3-23.8 2.9-38.1 3.4 0 0 2.7 39.5-6.8 41.2.5 0 7-.3 11.6-4.7 5-4.8 36.1-40.2 33.3-39.9z" fill="#591f91"/>
+              <path d="M84.5 141c-.7 0-1.4-.1-2.2-.1 1.8-.3 3-.9 4.9-2.3 3.8-2.7 5-7.4 5.4-9.3 1.7-9.5 4-23.6 5.1-37.9 2-25.2.8-42 .8-42L134 15.6s2.6 18.8 4.1 40.1c.9 13.9 1.2 26.2 1.3 33 0 .5.4 5.4-4.2 9.8-5 4.8-30.4 29-40.5 38.7-4.8 4.4-9.7 3.8-10.2 3.8z" fill="#73be28"/>
+            </svg>
+          </div>
+          <div class="company-badge">Application letter - Dynatrace India</div>
+          <h1>
+            Security Analyst / Cloud Security Engineer
+            <span class="role-gradient">built for secure, observable cloud systems.</span>
+          </h1>
+        </section>
+
+        <aside class="meta-grid" aria-label="Role metadata">
+          <div class="meta-card">
+            <span class="meta-label">Company</span>
+            <strong>Dynatrace India</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Type</span>
+            <strong>SaaS / Product</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Focus</span>
+            <strong>Application Security, Cloud Observability, Runtime Security</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-label">Submission</span>
+            <strong><a href="mailto:india.hr@dynatrace.com">india.hr@dynatrace.com</a></strong>
+          </div>
+        </aside>
+      </header>
+
+      <section class="body">
+        <div class="letter-main">
+          <section class="section">
+            <p class="salutation">Dear Dynatrace India Hiring Team,</p>
+            <p>
+              I am Shubhankar Chavan from MIT-ADT University, writing to express my interest in the
+              <span class="highlight">Security Analyst / Cloud Security Engineer</span> opportunity at Dynatrace India.
+              Dynatrace stands out to me because it brings observability, security, automation, and AI-assisted intelligence into one product experience for complex cloud-native environments. That is exactly the kind of engineering culture I want to contribute to: precise, security-aware, deeply technical, and built for real production impact.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2>Why Dynatrace</h2>
+            <p>
+              I am inspired by Dynatrace's mission around <span class="accent-blue">AI-powered observability</span> and its ability to help teams understand modern clouds with clarity. For a security role, that is powerful: strong visibility into applications, services, runtime behavior, dependencies, and infrastructure can reduce blind spots before they become incidents.
+            </p>
+            <p>
+              The work described across Dynatrace's careers and product ecosystem aligns strongly with my interests in <span class="accent-green">secure software delivery, runtime defense, DevSecOps practices, and product-grade cloud engineering</span>. I would be excited to learn from your teams and contribute to the security mindset that protects customers running critical digital systems.
+            </p>
+          </section>
+
+          <section class="section">
+            <h2>What I Bring</h2>
+            <p>
+              I bring a learner's discipline, hands-on technical curiosity, and the ability to connect security concepts with product engineering realities. My goal is to support teams that need clean analysis, sharp documentation, and steady execution across application security, cloud telemetry, and secure-by-design workflows.
+            </p>
+
+            <div class="pillar-grid">
+              <article class="pillar" style="--stripe: var(--dt-blue);">
+                <h3>Application Security</h3>
+                <p>Security-minded review of application behavior, risk patterns, common weaknesses, and secure development practices.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--dt-green);">
+                <h3>Cloud Observability</h3>
+                <p>Interest in telemetry, traces, logs, metrics, service health, and cloud-native visibility for faster decisions.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--dt-purple);">
+                <h3>Runtime Security</h3>
+                <p>Focus on understanding live behavior, suspicious activity, workload exposure, and continuous detection signals.</p>
+              </article>
+              <article class="pillar" style="--stripe: var(--dt-forest);">
+                <h3>DevSecOps</h3>
+                <p>Commitment to building security into workflows through automation, documentation, collaboration, and repeatable checks.</p>
+              </article>
+            </div>
+
+            <div class="tags" aria-label="Key skills">
+              <span class="tag">Application Security</span>
+              <span class="tag">Cloud Observability</span>
+              <span class="tag">Runtime Security</span>
+              <span class="tag">DevSecOps</span>
+              <span class="tag">SaaS Product Mindset</span>
+              <span class="tag">Security Analysis</span>
+            </div>
+          </section>
+
+          <section class="section commitment">
+            <h2>Commitment</h2>
+            <p>
+              If given the opportunity, I will bring consistency, humility, and a strong ownership mindset to Dynatrace India. I am ready to learn quickly, collaborate with engineering and security teams, and contribute to product security outcomes that matter to customers.
+            </p>
+            <p>
+              I would be grateful for the chance to discuss how my interest in cloud security, observability, and DevSecOps can support Dynatrace's work in India.
+            </p>
+          </section>
+        </div>
+
+        <aside class="side-panel" aria-label="Applicant details">
+          <section class="profile-card">
+            <div class="avatar" aria-hidden="true">SC</div>
+            <h2>Shubhankar Chavan</h2>
+            <p class="sub">MIT-ADT University<br />Security Analyst / Cloud Security Engineer applicant</p>
+
+            <div class="contact-list">
+              <a class="contact-link" href="tel:+919657526862"><span class="dot" style="--dot: var(--dt-blue);"></span>+91-9657526862</a>
+              <a class="contact-link" href="mailto:shubhankarchavan01@gmail.com"><span class="dot" style="--dot: var(--dt-green);"></span>shubhankarchavan01@gmail.com</a>
+              <a class="contact-link" href="https://shubhankargithub.github.io/SHUBHANKAR/" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--dt-purple);"></span>Portfolio</a>
+              <a class="contact-link" href="https://github.com/shubhankargithub" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--dt-forest);"></span>GitHub</a>
+              <a class="contact-link" href="https://www.linkedin.com/in/shubhankarchavan/" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--dt-blue);"></span>LinkedIn</a>
+              <a class="contact-link" href="http://g.co/kgs/Z9ug8w" target="_blank" rel="noopener"><span class="dot" style="--dot: var(--dt-green);"></span>Google Profile</a>
+            </div>
+          </section>
+
+          <section class="mini-panel">
+            <h3>Career Target</h3>
+            <p>To contribute to a product security team that protects complex cloud environments with observability, automation, and runtime intelligence.</p>
+          </section>
+
+          <section class="mini-panel">
+            <h3>Company Links</h3>
+            <p>
+              <a href="https://careers.dynatrace.com" target="_blank" rel="noopener">careers.dynatrace.com</a><br />
+              <a href="https://in.linkedin.com/jobs/dynatrace-pune-jobs" target="_blank" rel="noopener">LinkedIn Dynatrace Pune Jobs</a>
+            </p>
+          </section>
+        </aside>
+      </section>
+
+      <footer class="closing">
+        <section class="signature">
+          <p>
+            Sincerely,<br />
+            <strong>Shubhankar Chavan</strong>
+            MIT-ADT University
+          </p>
+          <a class="cta" href="mailto:india.hr@dynatrace.com?subject=Application%20for%20Security%20Analyst%20%2F%20Cloud%20Security%20Engineer%20-%20Shubhankar%20Chavan">Email HR</a>
+        </section>
+
+        <section class="wish">
+          <h2>Wishing Dynatrace India continued success and leadership in AI-powered cloud observability and secure software intelligence.</h2>
+        </section>
+        <p class="print-note">Prepared as a single-file HTML application letter.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
